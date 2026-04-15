@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GEO Skill for Claude Code | Jessica Redman</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0d0d0d;
+            color: #f0f0f0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 540px;
+            width: 100%;
+            padding: 40px 24px;
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(255, 45, 117, 0.15);
+            color: #ff2d75;
+            font-size: 13px;
+            font-weight: 600;
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-bottom: 24px;
+            letter-spacing: 0.5px;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            line-height: 1.25;
+            margin-bottom: 16px;
+        }
+
+        h1 span {
+            background: linear-gradient(135deg, #ff2d75, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subtitle {
+            font-size: 17px;
+            color: #999;
+            line-height: 1.6;
+            margin-bottom: 32px;
+        }
+
+        .features {
+            text-align: left;
+            margin-bottom: 36px;
+        }
+
+        .feature {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 10px 0;
+        }
+
+        .feature-icon {
+            flex-shrink: 0;
+            width: 20px;
+            height: 20px;
+            background: rgba(168, 85, 247, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 2px;
+            font-size: 11px;
+            color: #a855f7;
+        }
+
+        .feature-text {
+            font-size: 15px;
+            color: #ccc;
+            line-height: 1.5;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        input[type="text"],
+        input[type="email"] {
+            width: 100%;
+            padding: 14px 16px;
+            border-radius: 10px;
+            border: 1px solid #333;
+            background: #1a1a1a;
+            color: #f0f0f0;
+            font-size: 15px;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus {
+            border-color: #a855f7;
+        }
+
+        input::placeholder { color: #666; }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            border-radius: 10px;
+            border: none;
+            background: linear-gradient(135deg, #ff2d75, #a855f7);
+            color: white;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+
+        button:hover { opacity: 0.9; }
+
+        .privacy {
+            font-size: 12px;
+            color: #666;
+            margin-top: 12px;
+        }
+
+        .author {
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid #222;
+            font-size: 14px;
+            color: #777;
+        }
+
+        .author a {
+            color: #a855f7;
+            text-decoration: none;
+        }
+
+        .author a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="badge">FREE CLAUDE CODE SKILL</div>
+
+        <h1>Optimise your content for <span>AI citations</span></h1>
+
+        <p class="subtitle">
+            A Claude Code slash command that applies research-backed GEO tactics to your content. Built from real campaign data and peer-reviewed research.
+        </p>
+
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">+</div>
+                <div class="feature-text">Audit pages against the tactics proven to boost AI visibility by up to 40%</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">+</div>
+                <div class="feature-text">Build comparison pages, product pages, and guides structured for citation</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">+</div>
+                <div class="feature-text">Identify gaps in your brand's AI recommendation footprint</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">+</div>
+                <div class="feature-text">Backed by data from AirOps, Ahrefs, Semrush, G2, and the KDD 2024 GEO paper</div>
+            </div>
+        </div>
+
+        <form action="https://formsubmit.co/jessica@didgeheads.com" method="POST">
+            <!-- FormSubmit config -->
+            <input type="hidden" name="_subject" value="New GEO Skill Download">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_next" value="https://didgeheads.github.io/geo-skill/thanks.html">
+            <input type="hidden" name="_template" value="table">
+
+            <input type="text" name="name" placeholder="Your name" required>
+            <input type="email" name="email" placeholder="Your email" required>
+            <button type="submit">Download the GEO Skill</button>
+        </form>
+
+        <p class="privacy">No spam. Your details are only used to send you the file.</p>
+
+        <div class="author">
+            Created by <strong>Jessica Redman</strong> - SEO, GEO &amp; Content Consultant<br>
+            <a href="https://didgeheads.com">Didgeheads</a>
+        </div>
+    </div>
+</body>
+</html>
